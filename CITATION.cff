@@ -4,6 +4,14 @@ title: "Universality of Central Charge c = 1 in Non-Solvable Coupled-Ising and A
 version: "1.0.0"
 date-released: "2026-12-03"
 license: MIT
+doi: "10.5281/zenodo.24760614"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24760614"
+    description: "Zenodo version DOI (v1.0.0)"
+  - type: doi
+    value: "10.5281/zenodo.24760613"
+    description: "Zenodo concept DOI (all versions)"
 authors:
   - alias: "sntntHb"
 repository-code: "https://github.com/sntntHb/c1-universality-lean4"

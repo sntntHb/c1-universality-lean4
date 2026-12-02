@@ -1,10 +1,16 @@
 # ORB-PHYS-68: Universality of Central Charge $c=1$ in Non-Solvable Coupled-Ising / Ashkin–Teller Models (Lean 4)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24760614.svg)](https://doi.org/10.5281/zenodo.24760614)
+[![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24760613.svg)](https://doi.org/10.5281/zenodo.24760613)
+[![unsolved-science PR #4028](https://img.shields.io/badge/unsolved--science-PR%20%234028-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4028)
+
 Complete rigorous proof and pure Lean 4 (`v4.36.0`) core formalization resolving OpenProblemBench problem **ORB-PHYS-68** (`ARXC-30110`): universality of the critical finite-size free-energy correction $c=1$, i.e. $\pi/(6\ell^2)$, in an explicit genuinely non-solvable symmetric coupled-Ising / Ashkin–Teller family across both signs of small coupling $0 < |\lambda| < \lambda_0$.
 
 - **Full Paper (LaTeX):** [`paper/c1_universality.tex`](paper/c1_universality.tex)
 - **Lean 4 Core Formalization:** [`C1Universality.lean`](C1Universality.lean) (731 lines, 315 verified declarations, zero external imports, zero `sorry`)
 - **Python Verification Suite:** [`verify_all.py`](verify_all.py) (495 lines, pure Python stdlib, 5/5 suites passing)
+- **Zenodo Archive:** Concept DOI [`10.5281/zenodo.24760613`](https://doi.org/10.5281/zenodo.24760613) | Version DOI (`v1.0.0`) [`10.5281/zenodo.24760614`](https://doi.org/10.5281/zenodo.24760614)
+- **Unsolved Science Submission:** [`Okidoki9903/unsolved-science#4028`](https://github.com/Okidoki9903/unsolved-science/pull/4028)
 
 ## Explicit Non-Solvable Model & Main Theorem
 
