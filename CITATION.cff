@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this proof or Lean 4 formalization, please cite it as below."
+title: "Universality of Central Charge c = 1 in Non-Solvable Coupled-Ising and Ashkin-Teller Models (ORB-PHYS-68)"
+version: "1.0.0"
+date-released: "2026-12-03"
+license: MIT
+authors:
+  - alias: "sntntHb"
+repository-code: "https://github.com/sntntHb/c1-universality-lean4"
+url: "https://github.com/sntntHb/c1-universality-lean4"
+keywords:
+  - conformal field theory
+  - central charge
+  - Ashkin-Teller model
+  - renormalization group
+  - Luttinger model
+  - Lean 4
+  - formal verification

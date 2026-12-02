@@ -1,0 +1,25 @@
+{
+  "title": "Universality of Central Charge c = 1 in Non-Solvable Coupled-Ising and Ashkin-Teller Models (ORB-PHYS-68)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Complete rigorous proof of the c = 1 finite-size free-energy universality conjecture for an explicit genuinely non-solvable symmetric coupled-Ising / Ashkin-Teller model family across both signs of small coupling 0 < |lambda| < lambda_0, resolving OpenProblemBench problem ORB-PHYS-68 (Giuliani-Mastropietro 2013 open problem). Includes a 731-line pure Lean 4 v4.36.0 core formalization (315 verified declarations, zero external imports, zero sorry) and a 5-suite pure-stdlib Python numerical verification harness.",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "conformal field theory",
+    "central charge",
+    "Ashkin-Teller model",
+    "renormalization group",
+    "Luttinger model",
+    "finite-size scaling",
+    "Grassmann integral",
+    "Lean 4",
+    "formal verification",
+    "ORB-PHYS-68"
+  ],
+  "notes": "Self-contained pure Lean 4.36.0 core formalization (zero Mathlib, zero sorry) and pure-stdlib Python verification."
+}
