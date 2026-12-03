@@ -1,5 +1,7 @@
 # ORB-PHYS-68: Universality of Central Charge $c=1$ in Non-Solvable Coupled-Ising / Ashkin–Teller Models (Lean 4)
 
+[![Verify Lean 4](https://github.com/sntntHb/c1-universality-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/c1-universality-lean4/actions/workflows/verify.yml)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24760614.svg)](https://doi.org/10.5281/zenodo.24760614)
 [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24760613.svg)](https://doi.org/10.5281/zenodo.24760613)
 [![unsolved-science PR #4028](https://img.shields.io/badge/unsolved--science-PR%20%234028-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4028)
